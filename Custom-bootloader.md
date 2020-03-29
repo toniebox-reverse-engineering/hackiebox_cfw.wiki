@@ -17,7 +17,7 @@ cc3200tool -p /dev/ttyUSB2 read_all_files targetdir/
 
 ## Install bootloader
 ### Get the bootloader
-Download the latest version from [here](https://github.com/toniebox-reverse-engineering/micropython/releases).
+Download the latest version from [here](https://github.com/toniebox-reverse-engineering/micropython/releases). Search for _prebootmgr_
 ### Move original bootloader
 First of all you need to copy you just backuped original mcuimg.bin from your toniebox to a different location where the custom bootloader can run it.
 ```
