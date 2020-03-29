@@ -16,6 +16,8 @@ cc3200tool -p /dev/ttyUSB2 read_all_files targetdir/
 **Attention: Writing files to flash via micropython creates clutter files on the flash. You may have problems to read it with [cc3200tool](https://github.com/toniebox-reverse-engineering/cc3200tool).** This is just a problem with the cc3200 tool!
 
 ## Install bootloader
+### Get the bootloader
+Download the latest version from [here](https://github.com/toniebox-reverse-engineering/micropython/releases).
 ### Move original bootloader
 First of all you need to copy you just backuped original mcuimg.bin from your toniebox to a different location where the custom bootloader can run it.
 ```
