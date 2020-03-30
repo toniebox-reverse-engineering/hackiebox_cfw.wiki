@@ -2,8 +2,7 @@
 The custom bootloader is a pre-bootloader that is placed before the original bootloader. Usally it just starts the original bootloader.
 
 # Known problems
-If the box is restarted (by pressing the ears without charger overhead or by going into sleep) tilting and tapping doesn't work anymore. You will need to disconnect restart the box by removing the battery or restarting it in micropython ( machine.reset() ).
-Micropython should be able to rewrite the bootloader via ftp but it isn't.
+Micropython should be able to rewrite the bootloader via ftp for OTA but it isn't.
 
 # Boot selection
 If you press and hold the big ear while starting the toniesbox (or while restarting it) the box now should blink green very short once a while (boots from pre_img.bin). _Keep the big ear pressed all the time or the box will leave the bootloader!_ If you press the small ear it should now blink twice (boots from pre_img1.bin), if you press it again it blinks thrice (boot from pre_img2.bin). Again and it starts over. 
