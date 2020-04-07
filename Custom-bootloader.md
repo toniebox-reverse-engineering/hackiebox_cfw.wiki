@@ -3,6 +3,7 @@ The custom bootloader is a pre-bootloader that is placed before the original boo
 
 # Known problems
 Micropython should be able to rewrite the bootloader via ftp for OTA but it isn't.
+If you are loading micropython, it may replace the current wifi configuration. So you may need to but the box into wifi ap mode (press both ears) and reenter your wifi. There may be a password on it, which is set by micropython "www.wipy.io".
 
 # Boot selection
 If you press and hold the big ear while starting the toniesbox (or while restarting it) the box now should blink green very short once a while (boots from pre_img.bin). _Keep the big ear pressed all the time or the box will leave the bootloader!_ If you press the small ear it should now blink twice (boots from pre_img1.bin), if you press it again it blinks thrice (boot from pre_img2.bin). Again and it starts over. 
