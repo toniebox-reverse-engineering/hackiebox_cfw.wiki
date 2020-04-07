@@ -3,6 +3,7 @@ The custom bootloader is a pre-bootloader that is placed before the original boo
 
 # Known problems
 Micropython should be able to rewrite the bootloader via ftp for OTA but it isn't.
+
 If you are loading micropython, it may replace the current wifi configuration. So you may need to but the box into wifi ap mode (press both ears) and reenter your wifi. There may be a password on it, which is set by micropython "www.wipy.io".
 
 # Boot selection
