@@ -6,7 +6,7 @@ If you are loading micropython, it may replace the current wifi configuration. S
 
 # Boot selection
 If you press and hold the big ear while starting the toniesbox (or while restarting it) the box now should blink green very short once a while (boots from pre_img.bin). _Keep the big ear pressed all the time or the box will leave the bootloader!_ If you press the small ear it should now blink twice (boots from pre_img1.bin), if you press it again it blinks thrice (boot from pre_img2.bin). Again and it starts over. 
-**Keep in mind if you boot a defective or non existing image, the box may needs to be restarted by replugging the battery**
+**Keep in mind if you boot a defective image, the box may needs to be restarted by replugging the battery. If you try to boot a non existing image it will boot the first one.**
 
 # Installation
 ## Backup
