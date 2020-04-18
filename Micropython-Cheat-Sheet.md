@@ -27,6 +27,9 @@ from machine import Pin
 #p_led_r = Pin('', mode=Pin.OUT) # TODO is analog pin 19 (TCK)
 p_led_g = Pin('GP25', mode=Pin.OUT)
 p_led_b = Pin('GP24', mode=Pin.OUT) # Power Pin must be on
+
+p_led_g(1) # Switch LED on
+p_led_g(0) # Switch LED off
 ```
 
 # Charger
