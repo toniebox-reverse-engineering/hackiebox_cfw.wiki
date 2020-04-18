@@ -2,7 +2,7 @@
 The custom bootloader is a pre-bootloader that is placed before the original bootloader. Usally it just starts the original bootloader.
 
 # Known problems
-If you are loading micropython, it may replace the current wifi configuration. So you may need to put the box into wifi ap mode (press both ears) and reenter your wifi. The AP may be named "mpy-toniebox".
+If you are loading micropython, it may replace the current wifi configuration. So you may need to put the box into wifi ap mode (press both ears) and reenter your wifi. The AP may be named "mpy-toniebox-revvox".
 
 # Boot selection
 If you press and hold the big ear while starting the toniesbox (or while restarting it) the box now should blink green very short once a while (boots from pre_img.bin). _Keep the big ear pressed all the time or the box will leave the bootloader!_ If you press the small ear it should now blink twice (boots from pre_img1.bin), if you press it again it blinks thrice (boot from pre_img2.bin). Again and it starts over. 
