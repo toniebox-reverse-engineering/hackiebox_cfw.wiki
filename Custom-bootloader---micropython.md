@@ -34,6 +34,9 @@ python2 cc.py -p /dev/ttyUSB0 write_file micropython.bin /sys/pre-img1.bin
 ```
 python2 cc.py -p /dev/ttyUSB0 write_file pre_bootloader.bin /sys/mcuimg.bin
 ```
-
+### Or as oneliner
+```
+python2 cc.py -p /dev/ttyUSB0 write_file mcuimg.bin /sys/pre-img.bin write_file micropython.bin /sys/pre-img1.bin write_file pre_bootloader.bin /sys/mcuimg.bin
+```
 # Updating
 You may connect via ftp to the box if micropython is loaded. Copy over the firmware files to /flash/sys/*.bin. It is normal that you don't see any files. You may replace the bootloader, the firmware or the bootfiles this way.
