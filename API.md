@@ -91,6 +91,18 @@ Full [dir]
 ### Result
 404 or { "success": true }
 
+## box-power power related commands
+### Parameters
+#### sub
+Subcommand
+### Subcommands
+#### reset
+Restarts the device
+#### hibernate
+Goes into hibernation
+### Result
+404 or { "success": true }
+
 # Endpoint /api/upload/*
 Standard POST file upload. Attention, only one upload at once supported or you may get corrupt files!
 ## Parameters
