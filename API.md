@@ -9,7 +9,7 @@ GET Parameter "cmd" as command name
 ```
 ## get-dir Directory file listing
 ### Parameters
-#### path
+#### dir
 Contains the target directory path
 ### Result
 ```
@@ -85,6 +85,7 @@ Full [target] dir path
 ### Result
 404 or { "success": true }
 ## delete-dir - Delete directory
+Removes an empty directory
 ### Parameters
 #### dir
 Full [dir]
