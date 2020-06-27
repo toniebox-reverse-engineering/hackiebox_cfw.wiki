@@ -60,8 +60,6 @@ Full [filepath]
 ### Result
 404 or { "success": true }
 
-
-
 ## create-dir - Create dir
 ### Parameters
 #### dir
@@ -103,6 +101,27 @@ Restarts the device
 Goes into hibernation
 ### Result
 404 or { "success": true }
+
+## cli - Command line interface
+### Parameters
+#### cli
+Command, type "help" for more details.
+### Result
+Raw command line result.
+Example for help
+```
+# help
+Help:
+
+i2c [-read] [-write] -a/ddress <value> -r/egister <value> [-v/alue <value>] [-l/ength <1>] [-o/utput <b>]
+ Access I2C
+
+beep [-m/idi-id <60>] [-l/ength <200>]
+ Beep with build-in DAC synthesizer
+
+help
+ Show this screen
+```
 
 # Endpoint /api/upload/*
 Standard POST file upload. Attention, only one upload at once supported or you may get corrupt files!
