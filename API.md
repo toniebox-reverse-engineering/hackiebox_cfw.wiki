@@ -101,6 +101,17 @@ Restarts the device
 Goes into hibernation
 ### Result
 404 or { "success": true }
+## box-rfid RFID related commands
+### Parameters
+#### sub
+Subcommand
+### Subcommands
+#### uid
+Sends uid information
+##### Result
+```
+{"active":true,"uid":"13:37:13:37:13:37:13:37","uidRaw":[55,19,55,19,55,19,55,19]}
+```
 
 ## cli - Command line interface
 ### Parameters
