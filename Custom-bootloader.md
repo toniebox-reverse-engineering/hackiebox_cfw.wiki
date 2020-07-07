@@ -14,7 +14,7 @@ If you press and hold the big ear while starting the toniesbox (or while restart
 Please make a **full file based backup** of your toniebox's flash with [cc3200tool](https://github.com/toniebox-reverse-engineering/cc3200tool).
 
 ```
-python2 cc.py -p /dev/ttyUSB0 read_all_files targetdir/
+python3 cc.py -p /dev/ttyUSB0 read_all_files targetdir/
 ```
 
 **Attention: Writing files to flash via micropython creates clutter files on the flash. You may have problems to read it with [cc3200tool](https://github.com/toniebox-reverse-engineering/cc3200tool).** This is just a problem with the cc3200 tool!
@@ -25,16 +25,16 @@ Download the latest version from [here](https://github.com/toniebox-reverse-engi
 ### Move original bootloader
 First of all you need to copy you just backuped original mcuimg.bin from your toniebox to a different location where the custom bootloader can run it.
 ```
-python2 cc.py -p /dev/ttyUSB0 read_file /sys/mcuimg.bin pre-img.bin
-python2 cc.py -p /dev/ttyUSB0 write_file pre-img.bin /sys/pre-img.bin
+python3 cc.py -p /dev/ttyUSB0 read_file /sys/mcuimg.bin pre-img.bin
+python3 cc.py -p /dev/ttyUSB0 write_file pre-img.bin /sys/pre-img.bin
 ```
 ### Install bootloader
 ```
-python2 cc.py -p /dev/ttyUSB0 write_file pre_bootloader.bin /sys/mcuimg.bin
+python3 cc.py -p /dev/ttyUSB0 write_file pre_bootloader.bin /sys/mcuimg.bin
 ```
 ### Or as oneliner
 ```
-python2 cc.py -p /dev/ttyUSB0 read_file /sys/mcuimg.bin mcuimg.bin write_file mcuimg.bin /sys/pre-img.bin write_file pre_bootloader.bin /sys/mcuimg.bin
+python3 cc.py -p /dev/ttyUSB0 read_file /sys/mcuimg.bin mcuimg.bin write_file mcuimg.bin /sys/pre-img.bin write_file pre_bootloader.bin /sys/mcuimg.bin
 
 ```
 ## SD 
@@ -94,5 +94,5 @@ You may connect via ftp to the box if micropython is loaded. Copy over the firmw
 
 ## Remove micropython files
 ```
-python2 cc.py -p /dev/ttyUSB0 erase_file __000__.fsb erase_file __001__.fsb erase_file __002__.fsb erase_file __003__.fsb erase_file __004__.fsb erase_file __005__.fsb erase_file __006__.fsb erase_file __007__.fsb erase_file __008__.fsb erase_file __009__.fsb erase_file __010__.fsb erase_file __011__.fsb erase_file __012__.fsb erase_file __013__.fsb erase_file __014__.fsb erase_file __015__.fsb erase_file __016__.fsb erase_file __017__.fsb erase_file __018__.fsb erase_file __019__.fsb erase_file __020__.fsb erase_file __021__.fsb erase_file __022__.fsb erase_file __023__.fsb erase_file __024__.fsb erase_file __025__.fsb erase_file __026__.fsb erase_file __027__.fsb erase_file __028__.fsb erase_file __029__.fsb erase_file __030__.fsb erase_file __031__.fsb
+python3 cc.py -p /dev/ttyUSB0 erase_file __000__.fsb erase_file __001__.fsb erase_file __002__.fsb erase_file __003__.fsb erase_file __004__.fsb erase_file __005__.fsb erase_file __006__.fsb erase_file __007__.fsb erase_file __008__.fsb erase_file __009__.fsb erase_file __010__.fsb erase_file __011__.fsb erase_file __012__.fsb erase_file __013__.fsb erase_file __014__.fsb erase_file __015__.fsb erase_file __016__.fsb erase_file __017__.fsb erase_file __018__.fsb erase_file __019__.fsb erase_file __020__.fsb erase_file __021__.fsb erase_file __022__.fsb erase_file __023__.fsb erase_file __024__.fsb erase_file __025__.fsb erase_file __026__.fsb erase_file __027__.fsb erase_file __028__.fsb erase_file __029__.fsb erase_file __030__.fsb erase_file __031__.fsb
 ```
