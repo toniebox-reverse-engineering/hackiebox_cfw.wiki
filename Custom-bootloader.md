@@ -46,8 +46,8 @@ Only the "pre-img.bin" is mandatory.
 
 1. pre-img.bin # You should place the original bootloader here
 2. pre-img1.bin # Usally for the custom firmware (in progress) - optional
-3. pre-img2.bin # currently not used - optional
-4. pre-img3.bin # Usally for micropython - optional
+3. pre-img2.bin # Recommened for backup CFW image - optional
+4. pre-img3.bin # Used for micropython in the past - optional
 
 # Other
 ## Error codes
