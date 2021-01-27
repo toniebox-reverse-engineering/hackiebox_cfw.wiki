@@ -53,7 +53,13 @@ Full [source] file path
 Full [target] file path
 ### Result
 404 or { "success": true }
-## delete-file - Move file to a different location
+## delete-file - Delete file
+### Parameters
+#### filepath
+Full [filepath]
+### Result
+404 or { "success": true }
+## delete-flash-file - Delete flash file
 ### Parameters
 #### filepath
 Full [filepath]
@@ -146,5 +152,5 @@ Skip bytes until [start]
 
 ### /api/upload/file
 Upload file to sd card.
-### /api/upload/flash-file - TBD
+### /api/upload/flash-file
 Upload file to flash
