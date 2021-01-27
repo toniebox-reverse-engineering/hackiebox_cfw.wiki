@@ -26,7 +26,7 @@ Read max [length] bytes
 ### Result
 Raw filestream
 
-## get-flash file - Sends the specified file from flash
+## get-flash-file - Sends the specified file from flash
 ### Parameters
 #### filepath
 Contains the target file path
