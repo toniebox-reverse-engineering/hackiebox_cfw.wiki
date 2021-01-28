@@ -145,6 +145,8 @@ Standard POST file upload. Attention, only one upload at once supported or you m
 ## Parameters
 ### filepath
 Specifies the target file path.
+### filesize
+(Flash file upload only)
 ### overwrite
 Enable to allow overwriting files
 ### start (optional)
