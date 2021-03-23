@@ -1,4 +1,9 @@
-# Description
+# Please use the new HackieboxNG bootloader
+[You can find the new Hackiebox bootloader here](https://github.com/toniebox-reverse-engineering/hackiebox_cfw_ng)
+
+
+# Description - ATTENTION DEPRECATED!
+**ATTENTION - This following text is about the deprecated Hackiebox SD Bootloader based on micropython!**
 The custom bootloader is a pre-bootloader that is placed before the original bootloader and can load images from the built in microSD. Usally it just starts the original bootloader.
 
 # Known problems
