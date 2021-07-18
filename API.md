@@ -118,6 +118,12 @@ Sends uid information
 ```
 {"active":true,"uid":"13:37:13:37:13:37:13:37","uidRaw":[55,19,55,19,55,19,55,19]}
 ```
+#### memory
+extracts tags memory (8 blocks a 4 bytes, SLIX-L)
+##### Result
+```
+[15,65,137,198,147,188,12,253,23,109,30,171,162,104,124,119,133,224,173,140,118,106,154,234,71,28,135,255,157,122,36,136]
+```
 
 ## cli - Command line interface
 ### Parameters
