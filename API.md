@@ -107,6 +107,21 @@ Restarts the device
 Goes into hibernation
 ### Result
 404 or { "success": true }
+
+## box-battery battery related commands
+### Parameters
+#### sub
+Subcommand
+### Subcommands
+#### start-test
+Starts a battery test (/revvox/batteryTest.csv)
+### Result
+404 or { "success": true }
+#### stats
+Prints current battery stats
+### Result
+{"charging":true,"low":false,"critical":false,"adcRaw":3286,"voltage":456,"testActive":false,"testActiveMinutes":0}
+
 ## box-rfid RFID related commands
 ### Parameters
 #### sub
