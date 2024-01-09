@@ -1,1 +1,1 @@
-Welcome to the hackiebox_cfw wiki!
+Moved to [tonies-wiki.revvox.de](https://tonies-wiki.revvox.de/docs/custom-firmware/cc3200/hackiebox-cfw/)
